@@ -27,7 +27,7 @@ run: $(BIN)
 
 # Limpiar archivos generados
 clean:
-	rm -f $(BIN) *.o laplace.dat resultado_*.png resultado_*.gp
+	rm -f $(BIN) *.o *.dat *.gif
 
 # Regla completa
 full: clean all run
