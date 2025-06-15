@@ -220,9 +220,6 @@ void gaussSeidel(vector<vector<double>> &matriz, int nx, int ny, double error, d
 		for (int i = 1; i < nx - 1; i++) {
 			for (int j = 1; j < ny - 1; j++) {
 
-
-
-
 				if (i > (nx710 - 1)  && j >  (ny3 - 1 )  ) {
 					matriz[i][j] = 0.0;	
 				} else if (i > (nx410 - 1)   && j >  (ny23 - 1 )  ){
